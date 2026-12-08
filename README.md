@@ -5,9 +5,3 @@
 ## التحميل
 - آخر نسخة: [v26.15](https://github.com/MahmoudRef3t/aya/releases/latest) — الملف `aya-26.15.apk`
 - التطبيق بيقرأ `releases/latest` من GitHub، فأي نسخة جديدة لازم تتحط **Latest** وإلا التحديث عند الناس هيقف.
-
-## البناء
-```
-cd aya17
-./build.sh
-```
