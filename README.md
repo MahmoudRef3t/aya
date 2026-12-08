@@ -3,19 +3,8 @@
 تطبيق أندرويد (Java) لتشغيل إذاعات القرآن الكريم، مع الأذكار والمناسبات والمسبحة.
 
 ## التحميل
-- آخر نسخة: [v38.0](https://github.com/MahmoudRef3t/aya/releases/latest) — الملف `aya-v38.0.apk`
+- آخر نسخة: [v26.15](https://github.com/MahmoudRef3t/aya/releases/latest) — الملف `aya-26.15.apk`
 - التطبيق بيقرأ `releases/latest` من GitHub، فأي نسخة جديدة لازم تتحط **Latest** وإلا التحديث عند الناس هيقف.
-
-## السورس
-سورس الأندرويد كامل + نسخة الويب، في ريلز منفصل: [source-v38](https://github.com/MahmoudRef3t/aya/releases/tag/source-v38)
-
-| الملف | إيه فيه |
-| --- | --- |
-| `aya-android-source-v38.zip` | مشروع الأندرويد (Java) كامل — `aya17/app/src` + `AndroidManifest.xml` + `build.sh` |
-| `AyaWeb-mvc-v38.zip` | نسخة الويب ASP.NET Core MVC (.NET 8) — نفس الشاشات والبيانات |
-
-### ملاحظة عن التوقيع
-مفتاح التوقيع (`radio.jks`) **مش** مرفوع مع السورس. أي بناء جديد من السورس هيتوقّع بمفتاح جديد، ومش هينفع يعمل تحديث فوق النسخ المثبتة عند الناس. لازم نفس مفتاح التوقيع الأصلي.
 
 ## البناء
 ```
